@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ae420b94-f152-49d2-baa5-13e631ad67ac" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lecture5/Exercise1/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lecture5/Exercise2/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lecture5/Exercise3/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lecture5/Exercise4/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lecture5/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/uiDesigner.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lecture1/Week1-Exercise1/Week1-Exercise1.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Lecture1/Week1-Exercise1/Week1-Exercise1.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lecture1/Week1-Exercise2/Week1-Exercise2.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Lecture1/Week1-Exercise2/Week1-Exercise2.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lecture1/Week1-Exercise3/Week1-Exercise3.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Lecture1/Week1-Exercise3/Week1-Exercise3.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lecture1/Week1-Exercise4/Week1-Exercise4.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Lecture1/Week1-Exercise4/Week1-Exercise4.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lecture1/Week1-Exercise5/Week1-Exercise5.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Lecture1/Week1-Exercise5/Week1-Exercise5.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lecture1/Week1-Exercise6/Week1-Exercise6.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Lecture1/Week1-Exercise6/Week1-Exercise6.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lecture1/Week1-Exercise7/Week1-Exercise7.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Lecture1/Week1-Exercise7/Week1-Exercise7.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lecture2/Lecture2.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Lecture2/Lecture2.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lecture2/Week2-Exercise1/Week2-Exercise1.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Lecture2/Week2-Exercise1/Week2-Exercise1.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lecture2/Week2-Exercise3/Week2-Exercise3.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Lecture2/Week2-Exercise3/Week2-Exercise3.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lecture2/Week2-Exercise4/Week2-Exercise4.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Lecture2/Week2-Exercise4/Week2-Exercise4.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lecture2/Week2-Exercise5/Week2-Exercise5.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Lecture2/Week2-Exercise5/Week2-Exercise5.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lecture3/Exercise1-Lecture3/Exercise1-Lecture3.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Lecture3/Exercise1-Lecture3/Exercise1-Lecture3.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lecture3/Exercise2-Lecture3/Exercise2-Lecture3.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Lecture3/Exercise2-Lecture3/Exercise2-Lecture3.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lecture3/Exercise3-Lecture3/Exercise3-Lecture3.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Lecture3/Exercise3-Lecture3/Exercise3-Lecture3.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lecture3/Exercise4-Lecture3/Exercise4-Lecture3.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Lecture3/Exercise4-Lecture3/Exercise4-Lecture3.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lecture3/Exercise5-Lecture3/Exercise5-Lecture3.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Lecture3/Exercise5-Lecture3/Exercise5-Lecture3.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lecture4/Exercise1-Lecture4/Exercise1-Lecture4.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Lecture4/Exercise1-Lecture4/Exercise1-Lecture4.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lecture4/Exercise2-Lecture4/Exercise2-Lecture4.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Lecture4/Exercise2-Lecture4/Exercise2-Lecture4.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lecture4/Exercise3-Lecture4/Exercise3-Lecture4.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Lecture4/Exercise3-Lecture4/Exercise3-Lecture4.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Trial_Midterm/Exercise1-MidtermTrial/Exercise1-MidtermTrial.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Trial_Midterm/Exercise1-MidtermTrial/Exercise1-MidtermTrial.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Trial_Midterm/Exercise2-MidtermTrial/Exercise2-MidtermTrial.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Trial_Midterm/Exercise2-MidtermTrial/Exercise2-MidtermTrial.iml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectId" id="3CUbH6D1yCkdbBcVo8gNhoXFylU" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "jdk.selected.JAVA_MODULE": "22",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Burner Folder\Computer-Interface-Programming-ID6075\Lecture5\Exercise1\src\main\java" />
+    </key>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ae420b94-f152-49d2-baa5-13e631ad67ac" name="Changes" comment="" />
+      <created>1776443004603</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1776443004603</updated>
+    </task>
+    <servers />
+  </component>
+</project>
